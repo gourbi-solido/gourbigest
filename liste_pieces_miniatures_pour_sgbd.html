@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Pièces d'une voiture miniature de collection</title>
+  <style>
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #cccccc;
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #f2f2f2;
+      font-weight: bold;
+    }
+    tr:nth-child(even) {
+      background-color: #fafafa;
+    }
+  </style>
+</head>
+<body>
+  <table>
+    <thead>
+      <tr>
+        <th>Ensemble</th>
+        <th>Pièce</th>
+        <th>Position</th>
+        <th>Rôle et description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Aileron / béquet</td>
+        <td>Arrière (AR)</td>
+        <td>Appendice aérodynamique sur la malle ou le haut du hayon</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Antenne</td>
+        <td>Pavillon AR, AVG ou ARG</td>
+        <td>Sur le toit arrière ou sur une aile</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Anti-brouillard avant droit</td>
+        <td>Avant droite (AVD)</td>
+        <td>Optique additionnelle ou intégrée pour le brouillard à l'avant droit</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Anti-brouillard avant gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Optique additionnelle ou intégrée pour le brouillard à l'avant gauche</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Antibrouillard / feu de jour ARD</td>
+        <td>Arrière droit (ARD)</td>
+        <td>Optique basse dans le pare-chocs arrière droit (le cas échéant)</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Antibrouillard / feu de jour ARG</td>
+        <td>Arrière gauche (ARG)</td>
+        <td>Optique basse dans le pare-chocs arrière gauche (le cas échéant)</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Antibrouillard / feu de jour AVD</td>
+        <td>Avant droite (AVD)</td>
+        <td>Optique basse dans le pare-chocs avant droit</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Antibrouillard / feu de jour AVG</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Optique basse dans le pare-chocs avant gauche</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Baignoire intérieure</td>
+        <td>Centrale intérieure</td>
+        <td>Plancher et coque interne de l'habitacle</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Banquette / sièges arrière</td>
+        <td>Arrière (ARG + ARD)</td>
+        <td>Assise et dossier arrière gauche et droit</td>
+      </tr>
+      <tr>
+        <td>Compartiment moteur</td>
+        <td>Bloc moteur & périphériques</td>
+        <td>Avant (AV) ou Arrière (AR)</td>
+        <td>Sous le capot avant (ou arrière sur moteur central/arrière)</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Calandre & grilles</td>
+        <td>Avant (AV)</td>
+        <td>Grille centrale et prises d'air du bouclier avant</td>
+      </tr>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Capot moteur</td>
+        <td>Avant (AV)</td>
+        <td>Ouvrant sur charnières ou fixe</td>
+      </tr>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Charnières / vérins arrière</td>
+        <td>Arrière gauche & Arrière droit</td>
+        <td>Mécanismes d'ouverture du coffre et des portes arrière</td>
+      </tr>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Charnières / vérins avant</td>
+        <td>Avant gauche & Avant droit</td>
+        <td>Mécanismes d'ouverture du capot et des portes avant</td>
+      </tr>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Coffre / hayon</td>
+        <td>Arrière (AR)</td>
+        <td>Ouvrant sur charnières ou fixe</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Console centrale</td>
+        <td>Avant / Centrale intérieure</td>
+        <td>Tunnel central, autoradio et levier de vitesse</td>
+      </tr>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Coque principale</td>
+        <td>Centrale / Globale</td>
+        <td>Structure extérieure formant la silhouette générale</td>
+      </tr>
+      <tr>
+        <td>Vitrage</td>
+        <td>Custode arrière droite</td>
+        <td>Arrière droite (ARD)</td>
+        <td>Petite vitre fixe de l'aile arrière droite</td>
+      </tr>
+      <tr>
+        <td>Vitrage</td>
+        <td>Custode arrière gauche</td>
+        <td>Arrière gauche (ARG)</td>
+        <td>Petite vitre fixe de l'aile arrière gauche</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Disque et étrier de frein ARD</td>
+        <td>Arrière droite (ARD)</td>
+        <td>Système de freinage visible derrière la jante arrière droite</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Disque et étrier de frein ARG</td>
+        <td>Arrière gauche (ARG)</td>
+        <td>Système de freinage visible derrière la jante arrière gauche</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Disque et étrier de frein AVD</td>
+        <td>Avant droite (AVD)</td>
+        <td>Système de freinage visible derrière la jante avant droite</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Disque et étrier de frein AVG</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Système de freinage visible derrière la jante avant gauche</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Essieu arrière</td>
+        <td>Arrière (AR)</td>
+        <td>Axe métallique reliant les roues arrière gauche et droite</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Essieu avant</td>
+        <td>Avant (AV)</td>
+        <td>Axe métallique reliant les roues avant gauche et droite</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Essuie-glace arrière</td>
+        <td>Arrière (AR)</td>
+        <td>Balai sur la lunette arrière (hayon)</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Essuie-glace avant droit</td>
+        <td>Avant droite (AVD)</td>
+        <td>Balai côté droit du pare-brise</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Essuie-glace avant gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Balai côté gauche du pare-brise</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Essuie-glace central</td>
+        <td>Avant central (AV)</td>
+        <td>Balai unique monté au centre du pare-brise (selon modèle)</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Feu arrière droit</td>
+        <td>Arrière droite (ARD)</td>
+        <td>Bloc optique arrière droit (stop, position, recul)</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Feu arrière gauche</td>
+        <td>Arrière gauche (ARG)</td>
+        <td>Bloc optique arrière gauche (stop, position, recul)</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Jante arrière droite</td>
+        <td>Arrière droite (ARD)</td>
+        <td>Partie centrale de la roue arrière droite</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Jante arrière gauche</td>
+        <td>Arrière gauche (ARG)</td>
+        <td>Partie centrale de la roue arrière gauche</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Jante avant droite</td>
+        <td>Avant droite (AVD)</td>
+        <td>Partie centrale de la roue avant droite</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Jante avant gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Partie centrale de la roue avant gauche</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Ligne et sorties d'échappement</td>
+        <td>Inférieure (AR, ARG ou ARD)</td>
+        <td>Tuyaux, silencieux et embouts arrière (gauche, droit ou double)</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Logos & plaques d'immatriculation</td>
+        <td>Avant (AV) & Arrière (AR)</td>
+        <td>Sur la calandre, le capot, le coffre et les boucliers</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Longue portée avant droit</td>
+        <td>Avant droite (AVD)</td>
+        <td>Projecteur additionnel haute puissance à l'avant droit (rallye / sport)</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Longue portée avant gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Projecteur additionnel haute puissance à l'avant gauche (rallye / sport)</td>
+      </tr>
+      <tr>
+        <td>Vitrage</td>
+        <td>Lunette arrière</td>
+        <td>Arrière (AR)</td>
+        <td>Vitrage principal arrière</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Mécanisme de direction</td>
+        <td>Avant (AVG ↔ AVD)</td>
+        <td>Tringlerie reliant les deux roues avant au volant</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Panneau de porte arrière droit</td>
+        <td>Arrière droite (ARD)</td>
+        <td>Garniture intérieure de la porte arrière droite</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Panneau de porte arrière gauche</td>
+        <td>Arrière gauche (ARG)</td>
+        <td>Garniture intérieure de la porte arrière gauche</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Panneau de porte avant droit</td>
+        <td>Avant droite (AVD)</td>
+        <td>Garniture intérieure de la porte avant droite</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Panneau de porte avant gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Garniture intérieure de la porte avant gauche</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Pare-chocs arrière</td>
+        <td>Arrière (AR)</td>
+        <td>Bouclier arrière complet</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Pare-chocs avant</td>
+        <td>Avant (AV)</td>
+        <td>Bouclier avant complet</td>
+      </tr>
+      <tr>
+        <td>Vitrage</td>
+        <td>Pare-brise</td>
+        <td>Avant (AV)</td>
+        <td>Vitrage principal avant</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Pédalier</td>
+        <td>Avant gauche (AVG) ou AVD</td>
+        <td>Sous le tableau de bord, côté conducteur</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Phare / optique avant droit</td>
+        <td>Avant droite (AVD)</td>
+        <td>Bloc optique principal avant droit</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Phare / optique avant gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Bloc optique principal avant gauche</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Plancher (châssis)</td>
+        <td>Inférieure centrale</td>
+        <td>Base inférieure fermant la miniature</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Pneu arrière droit</td>
+        <td>Arrière droite (ARD)</td>
+        <td>Enveloppe en caoutchouc de la roue arrière droite</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Pneu arrière gauche</td>
+        <td>Arrière gauche (ARG)</td>
+        <td>Enveloppe en caoutchouc de la roue arrière gauche</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Pneu avant droit</td>
+        <td>Avant droite (AVD)</td>
+        <td>Enveloppe en caoutchouc de la roue avant droite</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Pneu avant gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Enveloppe en caoutchouc de la roue avant gauche</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Poignées & baguettes droites</td>
+        <td>Droite (AVD & ARD)</td>
+        <td>Sur les portes et flancs droits</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Poignées & baguettes gauches</td>
+        <td>Gauche (AVG & ARG)</td>
+        <td>Sur les portes et flancs gauches</td>
+      </tr>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Portière arrière droite</td>
+        <td>Arrière droite (ARD)</td>
+        <td>Ouvrante ou moulée (sur berlines 4/5 portes, breaks, SUV)</td>
+      </tr>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Portière arrière gauche</td>
+        <td>Arrière gauche (ARG)</td>
+        <td>Ouvrante ou moulée (sur berlines 4/5 portes, breaks, SUV)</td>
+      </tr>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Portière avant droite</td>
+        <td>Avant droite (AVD)</td>
+        <td>Ouvrante ou moulée, côté passager</td>
+      </tr>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Portière avant gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Ouvrante ou moulée, côté conducteur (conduite à gauche)</td>
+      </tr>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Prise d'air / écope latérale droite</td>
+        <td>Droite (AVD ou ARD)</td>
+        <td>Ouverture aérodynamique ou de refroidissement côté droit</td>
+      </tr>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Prise d'air / écope latérale gauche</td>
+        <td>Gauche (AVG ou ARG)</td>
+        <td>Ouverture aérodynamique ou de refroidissement côté gauche</td>
+      </tr>
+      <tr>
+        <td>Carrosserie & Ouvrants</td>
+        <td>Prise d'air centrale (capot / toit)</td>
+        <td>Avant ou Pavillon central</td>
+        <td>Écope d'admission ou de refroidissement centrale</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Répétiteur de clignotant droit</td>
+        <td>Avant droite (AVD)</td>
+        <td>Sur l'aile avant droite ou le rétroviseur droit</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Répétiteur de clignotant gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Sur l'aile avant gauche ou le rétroviseur gauche</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Rétroviseur extérieur droit</td>
+        <td>Avant droite (AVD)</td>
+        <td>Fixé sur la porte ou l'aile avant droite</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Rétroviseur extérieur gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Fixé sur la porte ou l'aile avant gauche</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Rétroviseur intérieur</td>
+        <td>Avant supérieur central</td>
+        <td>Fixé en haut du pare-brise</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Siège avant droit</td>
+        <td>Avant droite (AVD)</td>
+        <td>Siège passager avant (ou conducteur sur conduite à droite)</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Siège avant gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Siège conducteur (ou passager sur conduite à droite)</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Suspension arrière</td>
+        <td>Arrière (AR)</td>
+        <td>Ensemble ou ressort d'amortissement du train arrière</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Suspension arrière droite</td>
+        <td>Arrière droite (ARD)</td>
+        <td>Ressort / amortisseur du train arrière droit</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Suspension arrière gauche</td>
+        <td>Arrière gauche (ARG)</td>
+        <td>Ressort / amortisseur du train arrière gauche</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Suspension avant</td>
+        <td>Avant (AV)</td>
+        <td>Ensemble ou ressort d'amortissement du train avant</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Suspension avant droite</td>
+        <td>Avant droite (AVD)</td>
+        <td>Ressort / amortisseur du train avant droit</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Suspension avant gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Ressort / amortisseur du train avant gauche</td>
+      </tr>
+      <tr>
+        <td>Châssis & Trains roulants</td>
+        <td>Suspension unique</td>
+        <td>Centrale / Globale</td>
+        <td>Dispositif de suspension commun ou central (selon conception)</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Tableau de bord</td>
+        <td>Avant intérieur (AVG → AVD)</td>
+        <td>Planche de bord s'étendant sur toute la largeur avant</td>
+      </tr>
+      <tr>
+        <td>Vitrage</td>
+        <td>Toit ouvrant / panoramique</td>
+        <td>Pavillon supérieur</td>
+        <td>Vitrage de toit le cas échéant</td>
+      </tr>
+      <tr>
+        <td>Accastillage & Détails</td>
+        <td>Trappe à carburant</td>
+        <td>Arrière gauche (ARG) ou ARD</td>
+        <td>Sur l'aile arrière gauche ou droite selon le modèle</td>
+      </tr>
+      <tr>
+        <td>Fixation</td>
+        <td>Vis, rivets et plots de fixation</td>
+        <td>Sous le châssis (AV & AR)</td>
+        <td>Points d'ancrage avant et arrière reliant châssis et coque</td>
+      </tr>
+      <tr>
+        <td>Vitrage</td>
+        <td>Vitre latérale arrière droite</td>
+        <td>Arrière droite (ARD)</td>
+        <td>Vitrage de la portière arrière droite</td>
+      </tr>
+      <tr>
+        <td>Vitrage</td>
+        <td>Vitre latérale arrière gauche</td>
+        <td>Arrière gauche (ARG)</td>
+        <td>Vitrage de la portière arrière gauche</td>
+      </tr>
+      <tr>
+        <td>Vitrage</td>
+        <td>Vitre latérale avant droite</td>
+        <td>Avant droite (AVD)</td>
+        <td>Vitrage de la portière avant droite</td>
+      </tr>
+      <tr>
+        <td>Vitrage</td>
+        <td>Vitre latérale avant gauche</td>
+        <td>Avant gauche (AVG)</td>
+        <td>Vitrage de la portière avant gauche</td>
+      </tr>
+      <tr>
+        <td>Habitacle (Intérieur)</td>
+        <td>Volant & colonne de direction</td>
+        <td>Avant gauche (AVG) ou AVD</td>
+        <td>Côté conducteur (AVG en Europe/USA, AVD au UK/Japon)</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
